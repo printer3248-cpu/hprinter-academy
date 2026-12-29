@@ -29,3 +29,5 @@ User-agent: Bingbot
 Allow: /
 
 Sitemap: https://academy.hprinter.co.kr/sitemap.xml
+
+#DaumWebMasterTool:0c6e9b78f6afa6b7208677f6743122070c267ad846e6970634a221ddbfa3fe30:i3Hu0ijEVrd9Rc8kwQ372g==
